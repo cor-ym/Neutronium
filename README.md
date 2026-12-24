@@ -5,7 +5,7 @@
 <p align="center"><b>AI models that run on your own PC.</b><br>
 Made by Makaria: <a href="https://makariatech.com">makariatech.com</a></p>
 
-Neutronium is a Windows app for big AI models on ordinary computers. A model that normally needs a server fits on your drive, runs on your processor or graphics card, and answers you without sending your chats anywhere.
+Neutronium is a Windows app for big AI models on normal computers. A model that usually needs a server now fits on your own drive, runs on your processor or graphics card, and answers you without sending your chats anywhere.
 
 ## What you can do with it
 
