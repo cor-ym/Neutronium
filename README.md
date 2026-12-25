@@ -5,7 +5,7 @@
 <p align="center"><b>AI models that run on your own PC.</b><br>
 Made by Makaria: <a href="https://makariatech.com">makariatech.com</a></p>
 
-Neutronium is a Windows app for big AI models on normal computers. A model that usually needs a server now fits on your own drive, runs on your processor or graphics card, and answers you without sending your chats anywhere.
+Neutronium is a Windows app for big AI models on ordinary computers. A model that normally needs a server fits on your drive, runs on your processor or graphics card, and answers you without sending your chats anywhere.
 
 ## What you can do with it
 
@@ -26,7 +26,7 @@ Neutronium is a Windows app for big AI models on normal computers. A model that 
 | Size in Neutronium | **7.9 GB** |
 | Same answer as the original | 90% of 9,000 test questions |
 | Speed on a graphics card | about 110 tokens a second (AMD RX 7800 XT) |
-| Speed without one | 3 to 15 tokens a second on 4 processor cores, depending on memory and SSD |
+| Speed without one | 3 to 15 tokens a second on 4 processor cores with a fast SSD, depending on memory |
 
 Measured on our own PC. Like every AI model it can be wrong, so check anything important.
 
