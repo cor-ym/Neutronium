@@ -3,7 +3,7 @@
 <h1 align="center">Neutronium</h1>
 
 <p align="center"><b>AI models that run on your own PC.</b><br>
-Made by Makaria: <a href="https://makariatech.com">makariatech.com</a></p>
+Made by Makaria: <a href="https://www.makariatech.com">www.makariatech.com</a></p>
 
 Neutronium is a Windows app for big AI models on ordinary computers. A model that normally needs a server fits on your drive, runs on your processor or graphics card, and answers you without sending your chats anywhere.
 
@@ -47,4 +47,4 @@ The installer is under [Releases](../../releases). You need an account that has 
 
 ## About Makaria
 
-Makaria is the company behind Neutronium. More at [makariatech.com](https://makariatech.com).
+Makaria is the company behind Neutronium. More at [www.makariatech.com](https://www.makariatech.com).
