@@ -21,7 +21,7 @@ Anything that lets somebody
 - run something on your PC that you did not allow
 - make Neutronium accept a changed installer or update
 
-Something else is broken, or the model gives a wrong answer? That is not a security problem. In the app, Settings > About > "Make a report" writes down what I need to know, and you can read every word before you send it to me.
+Something else is broken, or the model gives a wrong answer? That is not a security problem. In the app, Settings > About > "Make a report" writes down what I need to know, and you can read every word before you send it to me. Or write to support@makariatech.com.
 
 ## Which version gets fixes
 
