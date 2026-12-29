@@ -2,7 +2,7 @@
 
 ## Found a security problem?
 
-Please tell me privately first: **[report it here](https://github.com/cor-ym/Neutronium/security/advisories/new)**. You need a free GitHub account, and only you and I can see the report. Please do not post it in public before there is a fix.
+Please tell me first: **[report it here](https://github.com/cor-ym/Neutronium/security/advisories/new)**. You need a free GitHub account, and only you and I can see the report.
 
 What helps me:
 
