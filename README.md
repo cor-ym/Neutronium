@@ -43,6 +43,10 @@ Your chats, files and memories stay on your PC. Only your email, name and passwo
 
 If something goes wrong, you can send a report from the app. It goes out only when you press Send, you see every word of it first, and your name and chat are in it only if you tick them.
 
+## Questions, bugs, complaints
+
+Write to **support@makariatech.com**. Found a security problem? Please use the [private report](SECURITY.md) instead.
+
 ## Getting it
 
 The installer is under [Releases](../../releases). You need an account that has been given access. The app then downloads its model for you: Qwen3.6 35B, 9.4 GB. When there is a new version, the app asks you, and updates itself if you say yes.
